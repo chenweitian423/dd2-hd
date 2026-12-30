@@ -54,7 +54,7 @@ xcrun --sdk iphonesimulator swiftc \
 
 cp "$ROOT/Resources/Info.plist" "$APP_DIR/Info.plist"
 cp "$ROOT"/Resources/Icon*.png "$APP_DIR/"
-cp -R "$ROOT/Resources/web" "$APP_DIR/web"
+cp -R "$ROOT/web" "$APP_DIR/web"
 /usr/bin/codesign --force --sign - --timestamp=none "$APP_DIR"
 
 set +e

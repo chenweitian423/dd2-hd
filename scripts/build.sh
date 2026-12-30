@@ -33,7 +33,7 @@ xcrun --sdk iphoneos swiftc \
 echo "==> bundle resources"
 cp "$ROOT/Resources/Info.plist" "$APP_DIR/Info.plist"
 cp "$ROOT"/Resources/Icon*.png "$APP_DIR/"
-cp -R "$ROOT/Resources/web" "$APP_DIR/web"
+cp -R "$ROOT/web" "$APP_DIR/web"
 
 echo "==> ad-hoc sign"
 /usr/bin/codesign --force --sign - --timestamp=none "$APP_DIR"
