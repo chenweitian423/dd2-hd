@@ -192,6 +192,27 @@ button {
 }
 .tbtn.down { transform: scale(0.92); filter: brightness(1.22); }
 
+.tbtn.special {
+  right: 116px;
+  bottom: 88px;
+  width: 58px;
+  height: 58px;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  background: radial-gradient(circle at 36% 28%, #b9a5ff, #6248e8 68%, #2e2188);
+  border-color: rgba(210, 200, 255, 0.5);
+  box-shadow: 0 4px 16px rgba(80, 60, 220, 0.5), inset 0 2px 3px rgba(255, 255, 255, 0.35);
+}
+
+.act.tog { min-width: 74px; text-align: center; }
+.act.tog.on {
+  color: #fff;
+  font-weight: 700;
+  background: linear-gradient(180deg, #ff7a4a, var(--accent-deep));
+  border-color: rgba(255, 160, 120, 0.7);
+  box-shadow: 0 2px 10px rgba(226, 59, 32, 0.4);
+}
+
 /* ---------- loading ---------- */
 
 #loading {
@@ -324,4 +345,5 @@ button {
   #padBtns { width: 174px; height: 156px; }
   .tbtn.a { width: 74px; height: 74px; font-size: 24px; bottom: 26px; }
   .tbtn.b { width: 62px; height: 62px; font-size: 20px; right: 90px; }
+  .tbtn.special { right: 102px; bottom: 78px; width: 52px; height: 52px; font-size: 14px; }
 }

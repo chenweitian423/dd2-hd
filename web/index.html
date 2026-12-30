@@ -35,6 +35,7 @@
     <div id="dpadNib"></div>
   </div>
   <div id="padBtns">
+    <button class="tbtn special" id="btnSpecial" type="button" aria-label="必杀技">必杀</button>
     <button class="tbtn b" type="button" data-btn="b" aria-label="B 键">B</button>
     <button class="tbtn a" type="button" data-btn="a" aria-label="A 键">A</button>
   </div>
@@ -80,6 +81,16 @@
     <div class="row-hint">低音补强 · 齿音收敛 · 压缩 · 轻度房间混响（非重新编曲）</div>
 
     <div class="row">
+      <div class="row-label">金手指</div>
+      <div class="acts" id="cheatBtns">
+        <button type="button" class="act tog" data-cheat="invincible">无敌</button>
+        <button type="button" class="act tog" data-cheat="oneHit">一击倒地</button>
+        <button type="button" class="act tog" data-cheat="infLives">无限命</button>
+      </div>
+    </div>
+    <div class="row-hint">无敌 = Game Genie IAYEAA · 一击倒地 = AITXUY（拳击直接击倒敌人）· 无限命 = 生命锁定 9；切换即时生效</div>
+
+    <div class="row">
       <div class="row-label">存档</div>
       <div class="acts">
         <button type="button" class="act" id="btnSave">即时存档</button>
@@ -89,8 +100,8 @@
     </div>
 
     <div class="panel-foot">
-      <span>键盘：方向键/WASD · J/Z=B · K/X=A · Enter=START · Shift=SELECT</span>
-      <span>触屏：屏幕左右边缘向内滑 = 打开/关闭本菜单；支持蓝牙手柄</span>
+      <span>键盘：方向键/WASD · J/Z=B · K/X=A · L=必杀 · Enter=START · Shift=SELECT</span>
+      <span>触屏：右下「必杀」= A+B 旋风腿；屏幕左右边缘向内滑 = 打开/关闭本菜单；支持蓝牙手柄</span>
     </div>
   </div>
 </div>
