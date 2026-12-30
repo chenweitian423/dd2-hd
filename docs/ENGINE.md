@@ -79,6 +79,15 @@ CRT：桶形 `uv = 0.5 + cc·(1 + 0.055·r²)`（越界判黑）；R/B 通道 ±
 | 读档 | 关卡内 `saveState()` → 走两步 → `loadState()` → 画面与状态回到存档点，无异常 |
 | 菜单 | `#btnMenu` / `Esc` 打开设置面板，布局正常（见 `preview/07_menu.png`） |
 
+CI（GitHub Actions `macos-15`：Xcode 16.4 / iPhoneOS 18.5 SDK；run 52692391268，commit `07e2f8e`）：
+
+| 项 | 结果 |
+|---|---|
+| IPA | 274,379 B；内容 16 项（DD2HD 可执行 203,216 B arm64、web/ 5 文件 + rom/dd2.nes 262,160 B、Icon60@2x/3x、Info.plist）；公开下载 sha256 `7acde987d4aee84c1760f8049cdda30de64b7f56ae6d11351e96c34f3c8f20f1`（GitHub 存储侧会重写 zip 头部的 extra 字段，与本地 `unzip artifact.zip` 解出的字节仅在 zip 头上有 160 字节差异，内部 16 个文件 CRC/SHA-256 完全一致） |
+| 模拟器 | iPhone 17 / iOS 26.2：`DD2HD: page load finished`；截图为横屏标题画面（Akklaim / DOUBLE DRAGON / 双截龍 II），HUD、左侧 SELECT/START + 摇杆、右侧 A/B 布局正确，画面经过 HD-2D 管线渲染（WebGL2 在 iOS WebKit 下可用） |
+
+注意：GitHub 免费 `macos-15` runner 排队 1–15 分钟不等，偶发排队超 15 分钟被取消（job 无步骤、conclusion=cancelled）→ 重新 rerun；`simctl install` 首次可能超过 60 s 看门狗被截断，但 CoreSimulator 后台继续完成，launch 仍可用。
+
 未验证项：真机（15PM/iOS 18）帧率与发热、Sideloadly 签名后首次启动、真机蓝牙手柄、真机 `safe-area` 实际值、真机 AudioContext 首次解锁时序。
 
 ## 9. 截图（`preview/`，Chromium）

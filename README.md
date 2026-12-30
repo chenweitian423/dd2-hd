@@ -3,7 +3,8 @@
 把 FC/NES《双截龙 II：复仇》（Double Dragon II — The Revenge，Technos Japan 1989）跑进一套**自动 HD-2D 渲染管线**的 iOS 自签 App：jsnes 模拟器在网页层跑 ROM，WebGL2 负责高清重绘，外壳是 WKWebView。ROM 原样运行、玩法 100% 原版；「HD-2D」是渲染层的自动处理，不是逐场景手工重绘素材。
 
 - 适用：iPhone 15 Pro Max / iOS 18（最低 iOS 15，横屏，仅 arm64）
-- 现成 IPA：**[DD2HD-unsigned.ipa](https://github.com/chenweitian423/dd2-hd/releases/download/v1.0-ios.1/DD2HD-unsigned.ipa)**（发布后见 [Releases](../../releases)）
+- 现成 IPA：**[DD2HD-unsigned.ipa](https://github.com/chenweitian423/dd2-hd/releases/download/v1.0-ios.1/DD2HD-unsigned.ipa)**（274,379 B，sha256 `7acde987…f20f1`，tag `v1.0-ios.1`；历史版本见 [Releases](../../releases)）
+- 已在 iOS 26.2 模拟器（iPhone 17）实跑：本地服务、ROM 加载、jsnes、WebGL2 HD-2D 管线、音频与触控 UI 全部正常，标题画面见 `preview/` 与 CI artifact `sim-screenshots`；Chromium 无头下验证过 60 fps、三滤镜、触控/键盘/存档读档
 - 内置 ROM：`web/rom/dd2.nes`（iNES 1.0，mapper 4 / MMC3，PRG 128 KB + CHR 128 KB，262,160 B，CRC32 `a0f7027d`，MD5 `b94be0bf2e861bca19339920cd786f53`）
 - 仅供个人自签自用；游戏版权归 Technos Japan / Arc System Works 所有，请勿分发
 
