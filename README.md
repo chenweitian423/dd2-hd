@@ -12,7 +12,8 @@
 - **一键必杀**：右下新增紫色「必杀」按钮（键盘 `L` / `C`），自动输入 A+B 旋风腿
 
 - 适用：iPhone 15 Pro Max / iOS 18（最低 iOS 15，横屏，仅 arm64）；Bundle ID `com.dd2hd.ios`
-- 现成 IPA：见 [Releases](../../releases) 里的 `v2.0-ios.1`（`DD2HD-unsigned.ipa`）
+- 现成 IPA：**[DD2HD-unsigned.ipa v2.0-ios.1](https://github.com/chenweitian423/dd2-hd/releases/download/v2.0-ios.1/DD2HD-unsigned.ipa)**（3,083,041 B，sha256 `eb4e4e76…d2ec9`；v1 旧版见 Releases）
+- 已在 iOS 26.2 模拟器（iPhone 17）实跑 v2：本地服务、全景图加载、WebGL2 管线、必杀键 UI、音频与触控全部正常（CI `sim-screenshots`）；Chromium 无头下验证：第 1 关全景/滑屏/投影/金手指/必杀/三滤镜 60 fps 无报错
 - 内置 ROM：`web/rom/dd2.nes`（iNES 1.0，mapper 4 / MMC3，PRG 128 KB + CHR 128 KB，262,160 B，CRC32 `a0f7027d`，MD5 `b94be0bf2e861bca19339920cd786f53`）
 - 场景全景：`web/assets/m1_s0.png`、`m1_s1.png`（1280×960，由 `art_src/dd2_m1_street.png`、`dd2_m1_skyline.png` 经 `tools/prep_scenes.py` 清理底部伪影生成；参考构图来自 NES 背景截图 `tools/extract_assets.py` 同源思路）
 - 仅供个人自签自用；游戏版权归 Technos Japan / Arc System Works 所有，原版美术参考自 ROM，请勿分发
