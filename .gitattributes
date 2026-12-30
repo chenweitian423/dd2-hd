@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.png binary
+*.wav binary
+*.nes binary
+web/jsnes.min.js -diff
